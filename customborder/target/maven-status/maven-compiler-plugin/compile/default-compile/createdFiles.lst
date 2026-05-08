@@ -1,0 +1,7 @@
+de\plugin\customborder\listeners\PlayerMoveListener.class
+de\plugin\customborder\CustomBorderPlugin.class
+de\plugin\customborder\commands\BorderOpCommand.class
+de\plugin\customborder\commands\BorderCommand.class
+de\plugin\customborder\border\BorderManager.class
+de\plugin\customborder\border\CustomBorder.class
+de\plugin\customborder\storage\BorderStorage.class
