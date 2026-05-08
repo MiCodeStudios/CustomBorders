@@ -1,0 +1,25 @@
+name: CustomBorder
+version: '1.0.0'
+main: de.plugin.customborder.CustomBorderPlugin
+api-version: '1.21'
+description: Custom square world borders, fully independent of the vanilla Minecraft border.
+author: YourName
+website: https://modrinth.com/plugin/customborder
+
+commands:
+  border:
+    description: Border management command
+    usage: /border <create|remove|list|info|help> [args...]
+    permission: customborder.use
+  borderop:
+    description: Toggle border bypass for yourself (admin only)
+    usage: /borderop <on|off>
+    permission: customborder.admin
+
+permissions:
+  customborder.use:
+    description: Allows using basic border commands (create, list, info, help)
+    default: op
+  customborder.admin:
+    description: Allows bypassing borders, removing borders, and using /borderop
+    default: op

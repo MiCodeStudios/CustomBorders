@@ -1,0 +1,26 @@
+# -------------------------------------------------------
+#   CustomBorder Configuration
+#   Plugin by YourName | https://modrinth.com/plugin/customborder
+# -------------------------------------------------------
+
+# Distance (in blocks) from a border wall at which red particles become visible.
+particle-visibility-distance: 10.0
+
+# Whether the pushback mechanic is active at all. Can be toggled with /border pushback on|off.
+pushback-enabled: true
+
+# Distance (in blocks) from a border wall at which players start getting pushed back.
+pushback-distance: 3.0
+
+# Strength of the pushback velocity applied toward the border center.
+pushback-strength: 1.2
+
+# How often (in ticks) the proximity check runs. 20 ticks = 1 second.
+# Lower = more responsive, higher = better performance.
+check-interval: 5
+
+# Number of particle points spawned along each visible border wall per check.
+particle-count: 8
+
+# Height (in blocks) of the border wall. 10000 covers the full build height.
+border-height: 10000
